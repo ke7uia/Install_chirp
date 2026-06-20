@@ -1,4 +1,7 @@
 # Install_chirp
+
+---
+
 Linux Install of chirp 
 ## Remove chirp  
 - sudo apt remove chirp
@@ -22,3 +25,5 @@ Linux Install of chirp
     - pipx ensurepath
 ## Add user to this group
 - sudo usermod -a -G $(stat -c %G /dev/ttyUSB0) $USER
+
+---
